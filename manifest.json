@@ -1,0 +1,12 @@
+{
+  "name": "AVR Load to Watt",
+  "short_name": "Load→Watt",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#03040a",
+  "theme_color": "#03040a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
